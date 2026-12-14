@@ -34,7 +34,7 @@ Lighting, heating, water, power: your entire vehicle at a glance. An open, modul
 |---|---|
 | **HUB** | Runs Home Assistant and the vehicle network |
 | **LINK** | Wired/wireless connection to the HUB, keeps local logic running |
-| **MODULE** | Does the work: RELAY, SWITCH, INPUT, SENSE, DIM, CONNECT, GPIO |
+| **MODULE** | Does the work: RELAY, SWITCH, INPUT, SENSE, DIM, CONNECT. GPIO is an add-on board for the LINK |
 
 **Open software, documented hardware.** The software is open source. For every board we
 publish datasheet, schematic, 3D model and renderings.

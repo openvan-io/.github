@@ -26,7 +26,7 @@ Lighting, heating, water, power: your entire vehicle at a glance. An open, modul
 - **No subscription, no account.** You pay once. Nothing to renew, nothing to switch off remotely.
 - **Switches stay switches.** Button logic runs on the hardware itself — even when Home Assistant is off.
 - **Set up without code.** Decide in Home Assistant which button switches which light.
-- **Grows with your build.** Start small, add MODULEs when you need them.
+- **Grows with your build.** Start small, add modules when you need them.
 
 ## How it is built
 
@@ -34,7 +34,7 @@ Lighting, heating, water, power: your entire vehicle at a glance. An open, modul
 |---|---|
 | **HUB** | Runs Home Assistant and the vehicle network |
 | **LINK** | Wired/wireless connection to the HUB, keeps local logic running |
-| **MODULE** | Does the work: RELAY, SWITCH, INPUT, SENSE, DIM, CONNECT. GPIO is an add-on board for the LINK |
+| **Modules** | Does the work: RELAY, SWITCH, INPUT, SENSE, DIM, CONNECT. GPIO is an add-on board for the LINK |
 
 **Open software, documented hardware.** The software is open source. For every board we
 publish datasheet, schematic, 3D model and renderings.
